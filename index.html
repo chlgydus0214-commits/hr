@@ -1220,6 +1220,43 @@ background:radial-gradient(30% 36% at 30% 46%,rgba(76,123,232,.30),transparent 7
 /* r23 unify emphasis weight */
 h2 em,h4 em,.cc-ttl em,.vw-h em{font-weight:700!important}
 .about-head h2 em,.end h2 em{font-weight:400!important}
+
+/* r24 less machine-made: no window chrome, no fake cursors, Korean labels, no code-style mono */
+.nav-pos,.case-body[data-run]::after{display:none!important}
+:root{--mono:var(--sans)}
+.c2-sub,.c2-scroll{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,'Pretendard',monospace!important}
+.mono,.case-cover .cc-foot .lbl,.spread .pull-mark,.bignums>div .cap,.bar-chart .bar .yr,.funnel .step .lbl,.flow .node .step-n,.prog-row .lbl,.hero-num .hn-pre,.lp-core .lc-k,.hv-cap,.mock-cap,.dk-stamp,.du-lb,.jd-c a,.next-link>span:first-child,.takeaway-line::before{letter-spacing:.04em!important}
+.takeaway-line::before{content:"핵심"!important}
+.mk-job .jb-ttl{display:block;font-size:14px;font-weight:700;color:var(--ink);margin:2px 0 12px}
+.mk-job .jb-txt{display:block;font-size:12px;line-height:1.6;color:var(--sub);margin:12px 0 4px}
+.mk-doc .dc-t{display:block;margin-top:4px;font-size:11.5px;color:var(--sub);line-height:1.5}
+.mk-job .fchip.f2{bottom:-26px!important;left:-14px!important}
+.case-cover .cc-top{font-family:var(--sans)!important;letter-spacing:.04em!important}
+.mock.mk-job ~ .mock-cap{margin-top:46px!important}
+
+/* r25 static UI made meaningful */
+.mk-act{justify-content:space-between!important;align-items:center;border-top:1px solid var(--ink);padding-top:12px;margin-top:16px}
+.ma-flow,.aa-flow{font-size:11.5px;font-weight:600;color:var(--sub-dk)}
+.ma-flow i,.aa-flow i{font-style:normal;margin:0 7px;color:var(--accent)}
+.al-act{justify-content:flex-end!important}
+.al-act .aa-flow{margin-right:auto}
+.mock .chip.solid{display:inline-flex;align-items:center;padding:6px 10px;font-size:11.5px;font-weight:700;background:var(--ink);color:var(--paper);border:1px solid var(--ink)}
+.mk-job .jb-cta{justify-content:space-between;align-items:center;border-top:1px solid var(--ink);padding-top:12px;margin-top:18px}
+.mk-job .jb-cta .btn{padding:7px 14px;font-size:12px}
+.jc-rate{font-size:11.5px;font-weight:600;color:var(--sub-dk)}
+.jc-rate b{margin-left:10px;font-size:15px;font-weight:700;color:var(--ink)}
+.jc-rate i{font-style:normal;color:var(--accent);margin:0 2px}
+.mock.mk-job ~ .mock-cap{margin-top:18px!important}
+/* r26 tags not buttons */
+.ma-flow b,.aa-flow b{font-weight:700;color:var(--accent)}
+.al-act{justify-content:flex-start!important}
+.st-tag{display:inline-flex;align-items:center;gap:6px;padding:5px 9px;font-size:11.5px;font-weight:700;color:var(--ink);border:1px solid var(--ink);background:#fff;white-space:nowrap}
+.st-tag em{font-style:normal;font-size:10px;font-weight:700;color:#fff;background:var(--accent);padding:2px 5px}
+/* r27 browser-window cue: round dots on the left */
+.mock-hd{justify-content:flex-start!important}
+.mock-hd .dots{order:-1;gap:6px;margin-right:4px}
+.mock-hd .dots i{width:9px!important;height:9px!important;border-radius:50%!important;background:rgba(14,26,51,.18)}
+.mock-hd .dots i:first-child{background:rgba(14,26,51,.32)}
 </style></head>
 <body>
 
@@ -1262,7 +1299,7 @@ h2 em,h4 em,.cc-ttl em,.vw-h em{font-weight:700!important}
 <section class="impact" id="impact">
   <div class="wrap">
     <div class="impact-h rv">
-      <span class="mono">/ 핵심 성과</span>
+      <span class="mono">핵심 성과</span>
       <h2>입사 후 남긴 <em>성과</em>를 숫자로 정리했습니다.</h2>
     </div>
 
@@ -1311,7 +1348,7 @@ h2 em,h4 em,.cc-ttl em,.vw-h em{font-weight:700!important}
 <section class="overview jdmap" id="fit">
   <div class="wrap">
     <div class="overview-h rv">
-      <span class="mono">/ 핵심 역량</span>
+      <span class="mono">핵심 역량</span>
       <h2>다섯 개 영역을<br><em>세 가지 방식</em>으로 맡았습니다.</h2>
     </div>
     <div class="overview-grid">
@@ -1344,7 +1381,7 @@ h2 em,h4 em,.cc-ttl em,.vw-h em{font-weight:700!important}
 <section class="about" id="about">
   <div class="wrap">
     <div class="about-head rv">
-      <span class="mono">/ 소개</span>
+      <span class="mono">소개</span>
       <h2><em>Profile.</em></h2>
     </div>
 
@@ -1368,7 +1405,7 @@ h2 em,h4 em,.cc-ttl em,.vw-h em{font-weight:700!important}
 
     <div class="cv">
       <div class="cv-h rv">
-        <span class="mono">/ 이력</span>
+        <span class="mono">이력</span>
         <div class="cv-title">Record.</div>
       </div>
 
@@ -1430,7 +1467,7 @@ h2 em,h4 em,.cc-ttl em,.vw-h em{font-weight:700!important}
 <section class="overview" id="works">
   <div class="wrap">
     <div class="overview-h rv">
-      <span class="mono">/ 목차</span>
+      <span class="mono">목차</span>
       <h2><em>제도</em>로 남긴 여섯 가지 일.</h2>
     </div>
 
@@ -1512,7 +1549,7 @@ h2 em,h4 em,.cc-ttl em,.vw-h em{font-weight:700!important}
           <div class="mock-bd">
                         <ul class="mk-mx"><li class="hd"><span class="jb">직무</span><span class="cells-h">평가 기준</span><b>개수</b></li><li class="old"><span class="jb">기존</span><span class="cells"><i></i><i></i><i></i><i></i><i></i><i></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i></span><b>6</b><span class="tag">전 직종 공통</span></li><li class=""><span class="jb">직무 A</span><span class="cells"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><b>10</b></li><li class=""><span class="jb">직무 B</span><span class="cells"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="x"></i></span><b>9</b></li><li class=""><span class="jb">직무 C</span><span class="cells"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><b>10</b></li><li class="more"><span class="jb"></span><span class="cells-h">직무마다 별도 기준표 / 이의제기 절차 함께 신설</span><b></b></li></ul>
             <div class="mk-prog"><span>마감 준수율 / 기한 내 제출 부서</span><div class="bar"><i style="width:92%"></i><em style="left:44%">40%대</em></div><b>90% 이상</b></div>
-            <div class="mk-act"><span class="btn">이의제기<sup>신설</sup></span><span class="btn solid">제출<svg class="burst" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5v4.5M12 18v4.5M1.5 12H6M18 12h4.5M4.6 4.6l3.2 3.2M16.2 16.2l3.2 3.2M19.4 4.6l-3.2 3.2M7.8 16.2l-3.2 3.2"/></svg><svg class="cursor" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l14 8.2-6.1 1.5 3.6 6.9-2.6 1.3-3.6-6.9L5 18.5z" fill="#0E1A33" stroke="#fff" stroke-width="1.3" stroke-linejoin="round"/></svg></span></div>
+            <div class="mk-act"><span class="ma-flow">평가 결과<i>→</i><b>재계약 판단에 반영</b></span><span class="st-tag">이의제기 절차<em>신설</em></span></div>
           </div>
         </div>
         <span class="mock-cap">재구성 화면</span>
@@ -1523,7 +1560,7 @@ h2 em,h4 em,.cc-ttl em,.vw-h em{font-weight:700!important}
       <div><span class="lbl">역할</span><b>제도 설계와 운영 전담</b></div>
       <div><span class="lbl">범위</span><b>25개 이상 부서, 200명 이상</b></div>
       </div>
-    <div class="page-mark">P. 01 / 06</div>
+    
     </section>
 
   <section class="case-body ck1" data-run="Case 01 / 계약직 평가 제도 재설계">
@@ -1575,7 +1612,7 @@ h2 em,h4 em,.cc-ttl em,.vw-h em{font-weight:700!important}
           </p>
         </div>
       </div>
-      <a class="next-link" href="#case-02"><span>Next / Case 02</span><span class="nx-ttl">장애인 의무고용 관리</span><span class="nx-ar">↘</span></a>
+      <a class="next-link" href="#case-02"><span>다음 사례</span><span class="nx-ttl">장애인 의무고용 관리</span><span class="nx-ar">↘</span></a>
     </div>
   </section>
 </article>
@@ -1612,7 +1649,7 @@ h2 em,h4 em,.cc-ttl em,.vw-h em{font-weight:700!important}
       <div><span class="lbl">역할</span><b>의무고용 실무 전담 / 협약 단독 담당</b></div>
       <div><span class="lbl">협력</span><b>10여 개 유관기관 협업</b></div>
       </div>
-    <div class="page-mark">P. 02 / 06</div>
+    
     </section>
 
   <section class="case-body ck2" data-run="Case 02 / 장애인 의무고용 관리">
@@ -1710,16 +1747,16 @@ h2 em,h4 em,.cc-ttl em,.vw-h em{font-weight:700!important}
         <div class="lbl-wrap"><span class="lbl-ko">추진 방식</span></div>
         <div>
           <div class="flow">
-            <div class="node"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.8a3.2 3.2 0 0 1 0 6.2M21 20c0-2.8-1.8-5.1-4.3-5.8"/></svg></span><span class="step-n">01, 채용</span><h5>10여 개 유관기관 협업</h5><p>채용공고를 공유하고 구직자 추천을 받는 체계 구축.</p></div>
+            <div class="node"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.8a3.2 3.2 0 0 1 0 6.2M21 20c0-2.8-1.8-5.1-4.3-5.8"/></svg></span><span class="step-n">01&nbsp;&nbsp;채용</span><h5>10여 개 유관기관 협업</h5><p>채용공고를 공유하고 구직자 추천을 받는 체계 구축.</p></div>
             <span class="arr">→</span>
-            <div class="node"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="8" r="3.5"/><path d="M3.5 20c0-3.6 2.9-6.5 6.5-6.5 1.4 0 2.6.4 3.7 1.1"/><path d="M18.5 14v6M15.5 17h6"/></svg></span><span class="step-n">02, 정착</span><h5>근로지원인 제도 도입</h5><p>면담으로 고충을 파악하고 업무 보조가 필요한 직원에게 근로지원인을 연결.</p></div>
+            <div class="node"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="8" r="3.5"/><path d="M3.5 20c0-3.6 2.9-6.5 6.5-6.5 1.4 0 2.6.4 3.7 1.1"/><path d="M18.5 14v6M15.5 17h6"/></svg></span><span class="step-n">02&nbsp;&nbsp;정착</span><h5>근로지원인 제도 도입</h5><p>면담으로 고충을 파악하고 업무 보조가 필요한 직원에게 근로지원인을 연결.</p></div>
             <span class="arr">→</span>
-            <div class="node"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></svg></span><span class="step-n">03, 외부 인정</span><h5>장애인 취업사례집 수록</h5><p>서울시 사례집에 우수 담당자로 소개.</p></div>
+            <div class="node"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></svg></span><span class="step-n">03&nbsp;&nbsp;외부 인정</span><h5>장애인 취업사례집 수록</h5><p>서울시 사례집에 우수 담당자로 소개.</p></div>
           </div>
           <p class="takeaway-line">내부 전환배치와 직무 재설계도 검토했지만 대상 사례가 적어 고용률 효과가 작다고 판단했고 외부 채용 연계와 정착 지원에 집중했습니다.</p>
         </div>
       </div>
-      <a class="next-link" href="#case-03"><span>Next / Case 03</span><span class="nx-ttl">PA 직접 채용 체계 설계</span><span class="nx-ar">↘</span></a>
+      <a class="next-link" href="#case-03"><span>다음 사례</span><span class="nx-ttl">PA 직접 채용 체계 설계</span><span class="nx-ar">↘</span></a>
     </div>
   </section>
 </article>
@@ -1739,7 +1776,7 @@ h2 em,h4 em,.cc-ttl em,.vw-h em{font-weight:700!important}
       </div>
       <div class="cc-vis">
         <div class="docs3" aria-hidden="true">
-          <div class="dk d1"><span class="dk-k">01 / JD</span><b>직무기술서</b><span class="dk-s">PA 직무 첫 명문화</span><span class="sk" style="width:90%"></span><span class="sk" style="width:74%"></span><span class="sk" style="width:82%"></span><span class="sk" style="width:56%"></span></div>
+          <div class="dk d1"><span class="dk-k">01</span><b>직무기술서</b><span class="dk-s">PA 직무 첫 명문화</span><span class="sk" style="width:90%"></span><span class="sk" style="width:74%"></span><span class="sk" style="width:82%"></span><span class="sk" style="width:56%"></span></div>
           <div class="dk d2"><span class="dk-k">02</span><b>평가기준표</b><span class="dk-s">경력 / 진료과 경험 기준화</span><div class="dk-tbl"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
           <div class="dk d3"><span class="dk-k">03</span><b>계약서식</b><span class="dk-s">근로조건 / 수당 기준</span><span class="sk" style="width:88%"></span><span class="sk" style="width:70%"></span><span class="dk-sign"></span></div>
           <span class="dk-stamp">개정 이력 관리</span>
@@ -1752,7 +1789,7 @@ h2 em,h4 em,.cc-ttl em,.vw-h em{font-weight:700!important}
       <div><span class="lbl">역할</span><b>문서 3종 단독 설계 / 간호부 및 현업 부서와 협의</b></div>
       <div><span class="lbl">기간</span><b>2024.06 ~ 현재</b></div>
       </div>
-    <div class="page-mark">P. 03 / 06</div>
+    
     </section>
 
   <section class="case-body ck3" data-run="Case 03 / PA 직접 채용 체계 설계">
@@ -1800,7 +1837,7 @@ h2 em,h4 em,.cc-ttl em,.vw-h em{font-weight:700!important}
             </li>
             <li>
               <div>
-                <h5><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12a8.5 8.5 0 1 0 2.8-6.3L3.5 8.3"/><path d="M3.5 3.5v4.8h4.8M12 7.5V12l3 2"/></svg></span>개정 이력 관리대장 <span class="mono" style="display:inline-block;margin-left:8px;color:var(--sub-2)">/ 진행 중</span></h5>
+                <h5><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12a8.5 8.5 0 1 0 2.8-6.3L3.5 8.3"/><path d="M3.5 3.5v4.8h4.8M12 7.5V12l3 2"/></svg></span>개정 이력 관리대장 <span class="mono" style="display:inline-block;margin-left:8px;color:var(--sub-2)">진행 중</span></h5>
                 <p>간호법 시행 등 제도가 바뀔 때마다 3종 문서를 함께 개정하고 이력을 관리.</p>
               </div>
             </li>
@@ -1822,7 +1859,7 @@ h2 em,h4 em,.cc-ttl em,.vw-h em{font-weight:700!important}
           </p>
         </div>
       </div>
-      <a class="next-link" href="#case-04"><span>Next / Case 04</span><span class="nx-ttl">근태 데이터 검증 체계</span><span class="nx-ar">↘</span></a>
+      <a class="next-link" href="#case-04"><span>다음 사례</span><span class="nx-ttl">근태 데이터 검증 체계</span><span class="nx-ar">↘</span></a>
     </div>
   </section>
 </article>
@@ -1845,10 +1882,10 @@ h2 em,h4 em,.cc-ttl em,.vw-h em{font-weight:700!important}
           <div class="mock-hd"><span>HIS / 근태 자동 검출 / 월간</span><span class="dots"><i></i><i></i><i></i></span></div>
           <div class="mock-bd">
             <div class="al-sum"><span><b>5,500</b>건 / 월</span><span><b>3</b>종 검출 조건</span></div>
-            <div class="al-row"><span class="al-id">R01</span><span class="al-t">연장근로<em>주 12시간 초과</em></span><span class="chip red">AUTO</span></div>
-            <div class="al-row"><span class="al-id">R02</span><span class="al-t">휴게<em>휴게시간 미부여</em></span><span class="chip red">AUTO</span></div>
-            <div class="al-row"><span class="al-id">R03</span><span class="al-t">교대<em>연속 11시간 휴식 미확보</em></span><span class="chip red">AUTO</span></div>
-            <div class="al-act"><span>검출 건 / 근무표 대조</span><span class="btn solid">지급 전 정정<svg class="burst" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5v4.5M12 18v4.5M1.5 12H6M18 12h4.5M4.6 4.6l3.2 3.2M16.2 16.2l3.2 3.2M19.4 4.6l-3.2 3.2M7.8 16.2l-3.2 3.2"/></svg><svg class="cursor" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l14 8.2-6.1 1.5 3.6 6.9-2.6 1.3-3.6-6.9L5 18.5z" fill="#0E1A33" stroke="#fff" stroke-width="1.3" stroke-linejoin="round"/></svg></span></div>
+            <div class="al-row"><span class="al-id">01</span><span class="al-t">연장근로<em>주 12시간 초과</em></span><span class="chip red">자동 검출</span></div>
+            <div class="al-row"><span class="al-id">02</span><span class="al-t">휴게<em>휴게시간 미부여</em></span><span class="chip red">자동 검출</span></div>
+            <div class="al-row"><span class="al-id">03</span><span class="al-t">교대<em>연속 11시간 휴식 미확보</em></span><span class="chip red">자동 검출</span></div>
+            <div class="al-act"><span class="aa-flow">검출 건<i>→</i>근무표와 대조<i>→</i><b>급여 지급 전 정정</b></span></div>
           </div>
         </div>
         <span class="mock-cap">재구성 화면</span>
@@ -1859,7 +1896,7 @@ h2 em,h4 em,.cc-ttl em,.vw-h em{font-weight:700!important}
       <div><span class="lbl">범위</span><b>연장근로 / 휴게 / 교대자 휴식</b></div>
       <div><span class="lbl">역할</span><b>검출 로직 설계 / 시스템 교체 참여</b></div>
       </div>
-    <div class="page-mark">P. 04 / 06</div>
+    
     </section>
 
   <section class="case-body ck4" data-run="Case 04 / 근태 데이터 검증 체계">
@@ -1869,11 +1906,11 @@ h2 em,h4 em,.cc-ttl em,.vw-h em{font-weight:700!important}
         <div>
           <h4>검출 결과는 급여 <em>지급 전</em>에 바로잡았습니다.</h4>
           <div class="flow" style="margin-top:28px">
-            <div class="node"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg></span><span class="step-n">01, 감지</span><h5>검출 조건 3종</h5><p>연장근로 주 12시간 초과와 휴게 미부여, 교대 연속 11시간 휴식 미확보를 자동 검출해 월 단위로 전수 점검.</p></div>
+            <div class="node"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg></span><span class="step-n">01&nbsp;&nbsp;감지</span><h5>검출 조건 3종</h5><p>연장근로 주 12시간 초과와 휴게 미부여, 교대 연속 11시간 휴식 미확보를 자동 검출해 월 단위로 전수 점검.</p></div>
             <span class="arr">→</span>
-            <div class="node"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h11v8H8l-4 3z"/><path d="M15 9h5v8l-3-2h-6v-2"/></svg></span><span class="step-n">02, 대조</span><h5>지급 전 정정</h5><p>오류 대부분이 시스템 기록과 실제 근무시간의 불일치여서 근무표 및 수당 지급 기준과 대조해 지급 전에 정정.</p></div>
+            <div class="node"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h11v8H8l-4 3z"/><path d="M15 9h5v8l-3-2h-6v-2"/></svg></span><span class="step-n">02&nbsp;&nbsp;대조</span><h5>지급 전 정정</h5><p>오류 대부분이 시스템 기록과 실제 근무시간의 불일치여서 근무표 및 수당 지급 기준과 대조해 지급 전에 정정.</p></div>
             <span class="arr">→</span>
-            <div class="node"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="m9 12 2 2 4-4"/></svg></span><span class="step-n">03, 반영</span><h5>판례 반영과 인사편람 개정</h5><p>법령 개정과 최신 판례를 점검 기준에 반영하고 인사편람 개정.</p></div>
+            <div class="node"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="m9 12 2 2 4-4"/></svg></span><span class="step-n">03&nbsp;&nbsp;반영</span><h5>판례 반영과 인사편람 개정</h5><p>법령 개정과 최신 판례를 점검 기준에 반영하고 인사편람 개정.</p></div>
           </div>
         </div>
       </div>
@@ -1892,7 +1929,7 @@ h2 em,h4 em,.cc-ttl em,.vw-h em{font-weight:700!important}
           </p>
         </div>
       </div>
-      <a class="next-link" href="#case-05"><span>Next / Case 05</span><span class="nx-ttl">채용 프로세스 개선</span><span class="nx-ar">↘</span></a>
+      <a class="next-link" href="#case-05"><span>다음 사례</span><span class="nx-ttl">채용 프로세스 개선</span><span class="nx-ar">↘</span></a>
     </div>
   </section>
 </article>
@@ -1914,15 +1951,15 @@ h2 em,h4 em,.cc-ttl em,.vw-h em{font-weight:700!important}
         <div class="mock mk-job">
           <div class="mock-hd"><span>채용 페이지 / 공고 (ATS 채용솔루션)</span><span class="dots"><i></i><i></i><i></i></span></div>
           <div class="mock-bd">
-            <span class="sk tt" style="width:58%"></span><span class="sk" style="width:36%"></span>
-            <div class="jb-tabs"><span>기관 소개<em>NEW</em></span><span>근무조건<em>NEW</em></span><span>복리후생<em>NEW</em></span></div>
-            <span class="sk" style="width:92%"></span><span class="sk" style="width:80%"></span><span class="sk" style="width:68%"></span>
-            <div class="jb-cta"><span class="btn solid">지원하기<svg class="burst" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5v4.5M12 18v4.5M1.5 12H6M18 12h4.5M4.6 4.6l3.2 3.2M16.2 16.2l3.2 3.2M19.4 4.6l-3.2 3.2M7.8 16.2l-3.2 3.2"/></svg><svg class="cursor" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l14 8.2-6.1 1.5 3.6 6.9-2.6 1.3-3.6-6.9L5 18.5z" fill="#0E1A33" stroke="#fff" stroke-width="1.3" stroke-linejoin="round"/></svg></span></div>
+            <b class="jb-ttl">채용 공고 상세</b>
+            <div class="jb-tabs"><span>기관 소개<em>신설</em></span><span>근무조건<em>신설</em></span><span>복리후생<em>신설</em></span></div>
+            
+            <div class="jb-cta"><span class="jc-rate">지원 완료율<b>65.9% <i>→</i> 68.6%</b></span><span class="btn">지원하기</span></div>
           </div>
           <div class="fchip f1"><b>61%↑</b><span>공고 클릭 / 전년 대비</span></div>
-          <div class="fchip f2"><b>65.9 → 68.6%</b><span>지원 완료율</span></div>
+          
         </div>
-        <span class="mock-cap">재구성 화면 / NEW = 신설 섹션</span>
+        <span class="mock-cap">재구성 화면 / 신설 = 개편 때 새로 만든 항목</span>
       </div>
     </div>
     <div class="cc-foot">
@@ -1930,7 +1967,7 @@ h2 em,h4 em,.cc-ttl em,.vw-h em{font-weight:700!important}
       <div><span class="lbl">역할</span><b>전형 운영 전담 / 채용 사이트 단독 개편</b></div>
       <div><span class="lbl">규모</span><b>전형 약 75건(공고 기준) / 300여 명 (2026.10 기준)</b></div>
       </div>
-    <div class="page-mark">P. 05 / 06</div>
+    
     </section>
 
   <section class="case-body ck5" data-run="Case 05 / 채용 프로세스 개선">
@@ -1940,21 +1977,21 @@ h2 em,h4 em,.cc-ttl em,.vw-h em{font-weight:700!important}
         <div>
           <h4>공고 노출부터 면접 일정까지<br>세 단계를 차례로 바꿨습니다.</h4>
           <table class="dtab dtab-r">
-            <tr><th>No.</th><th>문제 진단</th><th>개선 조치</th><th>효과 (’24 → ’25)</th></tr>
+            <tr><th>구분</th><th>문제 진단</th><th>개선 조치</th><th>효과 (’24 → ’25)</th></tr>
             <tr>
-              <td class="k" data-label="No.">i.</td>
+              <td class="k" data-label="No.">1</td>
               <td data-label="문제 진단">합격자 지원 경로를 재조사해 신규 공고의 노출과 유입 부족 확인</td>
               <td data-label="개선 조치">직군별 타깃 플랫폼 선정과 <b>채널별 유입 성과 관리 체계 정착</b></td>
               <td data-label="효과 (’24 → ’25)"><b>클릭 61%↑</b><br>최종 제출 12%↑</td>
             </tr>
             <tr>
-              <td class="k" data-label="No.">ii.</td>
+              <td class="k" data-label="No.">2</td>
               <td data-label="문제 진단">채용 사이트 장기 미경신으로 기관 정보 전달력 저하</td>
               <td data-label="개선 조치">ATS 채용 페이지 <b>전면 재구성</b> (기관 소개 / 근무조건 / 복리후생 신설)</td>
               <td data-label="효과 (’24 → ’25)"><b>65.9 → 68.6%</b><br>지원 완료율</td>
             </tr>
             <tr>
-              <td class="k" data-label="No.">iii.</td>
+              <td class="k" data-label="No.">3</td>
               <td data-label="문제 진단">면접 일정이 맞지 않아 전형을 포기하는 지원자 발생</td>
               <td data-label="개선 조치"><b>면접 일정 조율 템플릿</b>과 지원자 응답 기한 절차 수립</td>
               <td data-label="효과 (’24 → ’25)"><b>미달 0건</b><br>2025년 지원 미달</td>
@@ -1986,7 +2023,7 @@ h2 em,h4 em,.cc-ttl em,.vw-h em{font-weight:700!important}
         </div>
       </div>
 
-      <a class="next-link" href="#case-06"><span>Next / Case 06</span><span class="nx-ttl">비정규직 처우 제도 정비</span><span class="nx-ar">↘</span></a>
+      <a class="next-link" href="#case-06"><span>다음 사례</span><span class="nx-ttl">비정규직 처우 제도 정비</span><span class="nx-ar">↘</span></a>
     </div>
   </section>
 </article>
@@ -2008,10 +2045,10 @@ h2 em,h4 em,.cc-ttl em,.vw-h em{font-weight:700!important}
         <div class="mock mk-doc">
           <div class="mock-hd"><span>비정규직 처우 / 통합 운영지침</span><span class="dots"><i></i><i></i><i></i></span></div>
           <div class="mock-bd">
-            <div class="dc-sec hot"><span class="dc-n">01</span><div><b>공정수당 신설</b><span class="sk" style="width:88%"></span><span class="sk" style="width:64%"></span></div></div>
-            <div class="dc-sec"><span class="dc-n">02</span><div><b>사전심사제와 위원 구성</b><span class="sk" style="width:80%"></span><span class="sk" style="width:52%"></span></div></div>
-            <div class="dc-sec"><span class="dc-n">03</span><div><b>휴복직 운영 절차</b><span class="sk" style="width:84%"></span><span class="sk" style="width:58%"></span></div></div>
-            <div class="dc-foot"><span class="chip solid">전사 공지</span><span>부서 준수 기준 명문화</span><svg class="cursor" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l14 8.2-6.1 1.5 3.6 6.9-2.6 1.3-3.6-6.9L5 18.5z" fill="#0E1A33" stroke="#fff" stroke-width="1.3" stroke-linejoin="round"/></svg></div>
+            <div class="dc-sec hot"><span class="dc-n">01</span><div><b>공정수당 신설</b><span class="dc-t">지급 대상과 요건</span></div></div>
+            <div class="dc-sec"><span class="dc-n">02</span><div><b>사전심사제와 위원 구성</b><span class="dc-t">채용 전 심사 단계와 위원 역할</span></div></div>
+            <div class="dc-sec"><span class="dc-n">03</span><div><b>휴복직 운영 절차</b><span class="dc-t">휴직부터 복직까지 한 절차로 통합</span></div></div>
+            <div class="dc-foot"><span class="st-tag">전사 공지</span><span>부서 준수 기준 명문화</span></div>
           </div>
         </div>
         <span class="mock-cap">재구성 도식</span>
@@ -2022,7 +2059,7 @@ h2 em,h4 em,.cc-ttl em,.vw-h em{font-weight:700!important}
       <div><span class="lbl">역할</span><b>제도 정비 전담</b></div>
       <div><span class="lbl">근거</span><b>2026 정부 처우개선 가이드라인 / 기간제법 제4조제1항제2호</b></div>
       </div>
-    <div class="page-mark">P. 06 / 06</div>
+    
     </section>
 
   <section class="case-body c03 ck6" data-run="Case 06 / 비정규직 처우 제도 정비">
@@ -2088,7 +2125,7 @@ h2 em,h4 em,.cc-ttl em,.vw-h em{font-weight:700!important}
           </p>
         </div>
       </div>
-      <a class="next-link" href="#vision"><span>Next</span><span class="nx-ttl">Vision</span><span class="nx-ar">↘</span></a>
+      <a class="next-link" href="#vision"><span>다음</span><span class="nx-ttl">입사 후 계획</span><span class="nx-ar">↘</span></a>
     </div>
   </section>
 </article>
@@ -2097,7 +2134,7 @@ h2 em,h4 em,.cc-ttl em,.vw-h em{font-weight:700!important}
 <section class="vision" id="vision">
   <div class="wrap">
     <div class="vision-head rv">
-      <span class="mono" style="color:var(--dark-sub)">/ 비전</span>
+      <span class="mono" style="color:var(--dark-sub)">비전</span>
       <div class="vh-main">
         <h2><span class="ln"><span class="li" style="--l:0">입사 첫 달에는</span></span><span class="ln"><span class="li" style="--l:1">법 변화부터 <em>점검</em>합니다.</span></span></h2>
         <p class="vh-lead">최근 법 개정과 입법 논의로 기업 인사 실무가 달라지는 세 영역을 골랐습니다. 카드마다 입사 후 확인할 항목과 실행 계획 및 관련 실무 경험을 함께 적었습니다.</p>
@@ -2107,21 +2144,21 @@ h2 em,h4 em,.cc-ttl em,.vw-h em{font-weight:700!important}
     <div class="vision-grid">
       <div class="rv">
         <span class="v-ic"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="14"/><path d="M20 11v9l6 4"/></svg></span>
-        <span class="mono">01, 근로시간</span>
+        <span class="mono">01&nbsp;&nbsp;근로시간</span>
         <h5>근무 형태와 관계없이 실근로시간이 기록되는지</h5>
         <p>포괄임금 규제 입법이 추진되며 <b>실근로시간 기록과 연장근로 승인</b>이 기업 인사의 쟁점이 됐습니다. 근무 형태별 기록 방식을 점검하고 수기 확인 구간은 자동 검출 조건으로 옮기겠습니다.</p>
         <p class="v-first"><span>관련 실무 경험</span>연장근로와 휴게 및 교대자 휴식 위반을 자동 검출해 월 단위로 전수 점검했습니다. <a href="#case-04">Case 04 보기 ↘</a></p>
       </div>
       <div class="rv">
         <span class="v-ic"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M7 9h18v12H14l-7 5z"/><path d="M25 15h8v13l-5-3h-9v-4"/></svg></span>
-        <span class="mono">02, 노사관계</span>
+        <span class="mono">02&nbsp;&nbsp;노사관계</span>
         <h5>개정 노동조합법에 맞춰 교섭 자료가 준비돼 있는지</h5>
         <p>2026년 3월 시행된 개정 노동조합법으로 <b>사용자 범위와 쟁의 대상</b>이 넓어졌습니다. 협력사 근로조건 중 회사가 정하는 항목부터 가려내고 교섭 자료를 공개용과 내부용으로 나눠 준비하겠습니다.</p>
         <p class="v-first"><span>관련 실무 경험</span>노사협의회와 단체교섭에 쓰인 임금 비교와 인력 현황 자료를 작성하며 노조 공개용과 비공개용을 나눴습니다. 매년 파업 때는 필수유지업무 인력 규모를 정했습니다. <a href="#fit">담당 범위 보기 ↘</a></p>
       </div>
       <div class="rv">
         <span class="v-ic"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="11" y="11" width="18" height="18"/><path d="M16 11V6M24 11V6M16 34v-5M24 34v-5M11 16H6M11 24H6M34 16h-5M34 24h-5"/><path d="M16 20h8"/></svg></span>
-        <span class="mono">03, HR AI</span>
+        <span class="mono">03&nbsp;&nbsp;HR AI</span>
         <h5>인사 업무에 AI를 쓰는 원칙이 정해져 있는지</h5>
         <p>2026년 1월 시행된 인공지능기본법은 <b>채용 판단에 쓰이는 AI</b>를 고영향 인공지능으로 분류합니다. 업무별로 AI에 넣는 데이터 범위와 사람이 최종 판단하는 단계를 정리하고 효과가 검증된 업무부터 사용 원칙을 문서로 만들겠습니다.</p>
         <p class="v-first"><span>관련 실무 경험</span>반복 문의 분석에 생성형 AI를 쓰기 전에 개인 식별 정보 삭제와 열람 권한부터 정했고 평가와 처우 판단에는 쓰지 않았습니다. 2026년 SQLD와 ADsP를 취득했습니다. <a href="#about">Profile 보기 ↘</a></p>
