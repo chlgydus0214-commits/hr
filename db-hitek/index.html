@@ -1301,6 +1301,11 @@ h2 em,h4 em,.cc-ttl em,.vw-h em{font-weight:700!important}
 .c2-for b{color:var(--ink);font-weight:700}
 @media (max-width:420px){.c2-for{font-size:10px;letter-spacing:.06em;padding:7px 10px;line-height:1.7;text-align:center;max-width:290px;margin-left:auto;margin-right:auto}}
 @media (prefers-reduced-motion:no-preference){html.mo .c2-for{opacity:0;animation:moFade .6s ease 1.55s both}}
+.jd-a.jd-nl{grid-template-columns:1fr;row-gap:10px}
+.jd-a.jd-nl dd{position:relative;padding-left:16px}
+.jd-a.jd-nl dd::before{content:"";position:absolute;left:0;top:.82em;width:7px;height:1.5px;background:var(--accent)}
+@media print{#fit .jd-a{font-size:12.5px;line-height:1.55}#fit .jd-a.jd-nl{row-gap:5px}#fit .jd-list li{padding-top:16px;padding-bottom:16px}#fit .overview-h{margin-bottom:20px}}
+@media print{.case-body .spread{padding-bottom:36px;margin-bottom:36px}.case-body .spread:last-of-type{margin-bottom:0}.case-body .flow{margin-top:18px!important}}
 </style></head>
 <body>
 
@@ -1360,7 +1365,7 @@ h2 em,h4 em,.cc-ttl em,.vw-h em{font-weight:700!important}
         <span class="kpi-dom"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5.6c0 4 3 6.6 7 8.4 4-1.8 7-4.4 7-8.4V6z"/><path d="m9 12 2 2 4-4"/></svg><span class="kpi-dl">노무</span></span>
         <span class="kpi-n">0<small>건</small></span>
         <span class="kpi-l">재직 기간 노동분쟁</span>
-        <span class="kpi-b">2023.02 ~ 현재 / 근태 자동 검출과 지급 전 정정</span>
+        <span class="kpi-b">2023.02 입사 이후 현재까지</span>
       </div>
       <div class="kpi rv">
         <span class="kpi-dom"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="12" height="15"/><path d="M9 4h6v3H9z"/><path d="m9.3 13 2 2 3.4-4"/></svg><span class="kpi-dl">평가</span></span>
@@ -1399,27 +1404,27 @@ h2 em,h4 em,.cc-ttl em,.vw-h em{font-weight:700!important}
     </div>
     <div class="overview-grid">
       <div class="overview-bio rv">
-        <div class="jd-scope"><span class="jd-scope-h">자격 요건과 우대사항</span><dl><dt>경력</dt><dd>인사팀 정규직 3년 10개월<small>2023.02 ~ 현재 / 자격 요건 3~8년 충족</small></dd><dt>사업장</dt><dd>임직원 약 2,500명 공공병원<small>24시간 교대근무 운영 / 직원수 1,000명 이상</small></dd><dt>급여</dt><dd>단시간근로자 급여 전담<small>월 100명 이상 / 3년 10개월 / 재지급과 회수 0건 / 우대 요건 급여실무 2년 이상</small></dd><dt>데이터</dt><dd>SQLD / ADsP (2026)<small>SQL(Oracle) 조건별 추출과 정합성 점검 / Excel 피벗과 함수 기반 대량 교차 검증</small></dd><dt>시스템</dt><dd>병원정보시스템(HIS) 교체 참여<small>근태 위반 자동 검출 로직 설계</small></dd><dt>노사</dt><dd>노사협의회와 단체교섭 자료 작성<small>임금 비교와 인력 현황 / 노조 공개용과 비공개용 구분</small></dd><dt>학력</dt><dd>고려대학교 미디어학부 학사</dd></dl></div>
+        <div class="jd-scope"><span class="jd-scope-h">자격 요건과 우대사항</span><dl><dt>경력</dt><dd>인사 경력 3년 10개월<small>2023.02 ~ 현재 / 자격 요건 3~8년</small></dd><dt>사업장</dt><dd>임직원 약 2,500명 공공병원<small>24시간 교대근무 / 우대 직원수 1,000명 이상</small></dd><dt>급여</dt><dd>단시간근로자 급여 3년 10개월 전담<small>월 100명 이상 / 우대 급여실무 2년 이상</small></dd></dl></div>
       </div>
       <ol class="jd-list">
         <li class="rv">
           <div class="jd-q"><span class="jd-n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>주요업무 01</span>근태 및 근무제도 개선</div>
-          <dl class="jd-a"><dt>검출</dt><dd>24시간 교대 사업장 월 <b>5,500건</b> 근태에서 연장근로 주 12시간 초과와 휴게 미부여 및 교대자 연속 11시간 휴식 미확보를 자동 검출하는 로직 설계. 도입 후 6개월 운영 기준 오류 감소와 대조 시간 <b>50% 단축</b></dd><dt>분석</dt><dd>반복 근태 문의 수백 건을 <b>12개 유형</b>으로 분류해 원인을 규정 문구의 모호함으로 특정하고 문구 개정</dd><dt>운영</dt><dd>2주 단위 탄력적 근로시간제 운영 부서 근태 일부 관리. 매년 파업 때 필수유지업무 인력 비율 산정과 유지 감독</dd></dl>
-          <p class="jd-c"><a href="#case-01">Case 01<span>근태 검증 체계</span></a><a href="#case-02">Case 02<span>근태 문의 분석</span></a></p>
+          <dl class="jd-a jd-nl"><dd>월 5,500건 교대근무 근태에서 연장근로 주 12시간 초과와 휴게 미부여 및 교대자 연속 11시간 휴식 미확보를 자동 검출하는 로직 설계. 도입 후 6개월 운영 기준 대조 시간 <b>50% 단축</b></dd><dd>반복 근태 문의 수백 건을 <b>12개 유형</b>으로 분류해 원인을 규정 문구의 모호함으로 특정하고 문구 개정</dd><dd>2주 단위 탄력적 근로시간제 운영 부서의 근태 관리 일부 담당</dd></dl>
+          <p class="jd-c"><a href="#case-01">Case 01<span>근태 검출 로직</span></a><a href="#case-02">Case 02<span>근태 문의 분석</span></a></p>
         </li>
         <li class="rv">
           <div class="jd-q"><span class="jd-n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12"/><circle cx="12" cy="12" r="2.6"/><path d="M6.5 9.5v5M17.5 9.5v5"/></svg>주요업무 02</span>보상체계 기획 및 운영</div>
-          <dl class="jd-a"><dt>기준</dt><dd>2026 정부 처우개선 가이드라인 개정 항목을 사내 기준에 모두 반영. 비정규직 <b>공정수당 지급 기준</b>을 2027년 1월 시행에 앞서 운영지침에 정비</dd><dt>계산</dt><dd>단시간근로자 시급과 주휴수당 계산부터 지급 전 검토까지 <b>3년 10개월 전담</b>. 지급 후 재지급과 회수 <b>0건</b>. 교대근무자 야간과 휴일 수당 산정 확인</dd><dt>자료</dt><dd>단체교섭과 노사협의회에 쓰인 <b>임금 비교</b> 자료 작성</dd></dl>
+          <dl class="jd-a jd-nl"><dd>2026 정부 처우개선 가이드라인 개정 항목을 사내 기준에 모두 반영하고 비정규직 <b>공정수당</b> 지급 대상과 요건을 2027년 1월 시행에 앞서 운영지침에 정비</dd><dd>단시간근로자 월 100명 이상의 시급과 주휴수당 계산부터 지급 전 검토까지 전담. 지급 후 재지급과 회수 <b>0건</b></dd><dd>교대근무자 야간과 휴일 수당 산정 확인</dd><dd>노사협의회와 단체교섭용 <b>임금 비교</b> 자료 작성. 노조 공개용과 비공개용을 나눠 작성</dd></dl>
           <p class="jd-c"><a href="#case-04">Case 04<span>처우 기준 정비</span></a><a href="#case-01">Case 01<span>근태와 수당</span></a></p>
         </li>
         <li class="rv">
           <div class="jd-q"><span class="jd-n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12"/><path d="M8 20h8M12 16v4"/><path d="M7 12l3-3 2 2 4-4"/></svg>주요업무 03</span>HR데이터 기반 운영 및 <span style="white-space:nowrap">e-HR</span> 반영</div>
-          <dl class="jd-a"><dt>시스템</dt><dd>병원정보시스템 교체에 참여해 근태 점검 기준을 <b>검출 로직</b>으로 설계. 판례를 반영해 인사편람 개정</dd><dt>산출</dt><dd>법인 전체 장애인 고용 미달 규모와 예상 부담금을 산출해 법정 기준보다 높은 목표 <b>4.2%</b>를 제안하고 승인받음</dd></dl>
-          <p class="jd-c"><a href="#case-01">Case 01<span>검출 로직 설계</span></a><a href="#case-05">Case 05<span>법인 부담금 산출</span></a></p>
+          <dl class="jd-a jd-nl"><dd>병원정보시스템 교체에 참여해 근태 점검 기준을 시스템 <b>검출 조건</b>으로 설계</dd><dd>법령 개정과 판례를 점검 기준에 반영하고 인사편람 개정</dd><dd>법인 전체 장애인 고용 미달 규모와 예상 부담금을 산출해 법정 기준보다 높은 목표 <b>4.2%</b>를 제안하고 승인받음</dd><dd>SQLD와 ADsP 취득(2026). SQL(Oracle) 조건별 추출과 Excel 함수로 대량 데이터 교차 검증</dd></dl>
+          <p class="jd-c"><a href="#case-01">Case 01<span>검출 조건 설계</span></a><a href="#case-05">Case 05<span>법인 부담금 산출</span></a></p>
         </li>
         <li class="rv">
-          <div class="jd-q"><span class="jd-n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="5" width="12" height="15"/><path d="M9 4h6v3H9z"/><path d="m9.3 13 2 2 3.4-4"/></svg>인사제도 / 자격 요건</span>평가와 직무 기준 / 현장 설명</div>
-          <dl class="jd-a"><dt>평가</dt><dd>계약직 평가를 <b>반기별 연 2회</b>로 통합하고 기준을 직무별 9~10개로 세분화. 25개 이상 부서 200명 이상 대상. 이의제기 절차 신설 후 2년간 이의제기 <b>0건</b></dd><dt>직무</dt><dd>2024년 PA(진료지원 간호사) 직접 채용에 맞춰 직무기술서와 평가기준표 및 계약서식 3종을 간호부와 협의해 <b>처음 설계</b>. 이후 모든 PA 채용에 적용하고 법 개정 때마다 함께 개정</dd><dt>설명</dt><dd>발달장애인 일자리 협약 전 두 일자리 제도를 부서에 설명하고 활용 부서 선별과 직무 설계 진행</dd></dl>
+          <div class="jd-q"><span class="jd-n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="5" width="12" height="15"/><path d="M9 4h6v3H9z"/><path d="m9.3 13 2 2 3.4-4"/></svg>인사제도 / 자격 요건</span>평가 제도와 현장 커뮤니케이션</div>
+          <dl class="jd-a jd-nl"><dd>계약직 평가를 연 6회에서 <b>반기별 연 2회</b>로 통합하고 기준을 직무별 9~10개로 세분화. 25개 이상 부서 200명 이상 대상. 이의제기 절차 신설 후 2년간 이의제기 <b>0건</b></dd><dd>2024년 PA(진료지원 간호사) 직접 채용에 맞춰 직무기술서와 평가기준표 및 계약서식 3종을 간호부와 협의해 <b>처음 설계</b>. 이후 모든 PA 채용에 적용하고 법 개정 때마다 함께 개정</dd><dd>발달장애인 일자리 협약 전 두 일자리 제도를 부서에 설명하고 활용 부서 선별과 직무 설계 진행</dd></dl>
           <p class="jd-c"><a href="#case-03">Case 03<span>평가 제도 재설계</span></a><a href="#case-05">Case 05<span>협약과 직무 설계</span></a></p>
         </li>
       </ol>
@@ -1440,7 +1445,7 @@ h2 em,h4 em,.cc-ttl em,.vw-h em{font-weight:700!important}
       <p class="b1 rv">
         교대 사업장의<br>
         근태와 계약직 평가 및<br>
-        <span class="accent-r">처우 기준</span>을 맡고 있습니다.
+        <span class="accent-r">처우 기준</span>을 다뤄 왔습니다.
       </p>
 
       <div class="b2 rv">
@@ -1524,7 +1529,7 @@ h2 em,h4 em,.cc-ttl em,.vw-h em{font-weight:700!important}
 
     <div class="overview-grid">
       <div class="overview-bio rv">
-        <p>근태와 데이터 분석 및 평가와 보상 순서로 놓았습니다. 숫자마다 집계 기준과 기간을 적었고 재구성 화면은 실제 시스템을 옮긴 것이 아니며 구조만 다시 그렸습니다.</p>
+        <p>공고 업무와 가까운 순서로 놓았습니다. 숫자마다 집계 기준과 기간을 적었고 재구성 화면은 실제 시스템을 옮긴 것이 아니며 구조만 다시 그렸습니다.</p>
       </div>
 
       <ol class="index-list">
@@ -2044,32 +2049,32 @@ h2 em,h4 em,.cc-ttl em,.vw-h em{font-weight:700!important}
     <div class="vision-head rv">
       <span class="mono" style="color:var(--dark-sub)">비전</span>
       <div class="vh-main">
-        <h2><span class="ln"><span class="li" style="--l:0">입사 첫 분기에는</span></span><span class="ln"><span class="li" style="--l:1">근태 데이터부터 <em>정리</em>합니다.</span></span></h2>
-        <p class="vh-lead">공고의 세 가지 업무 영역마다 입사 후 확인할 항목과 실행 계획 및 관련 실무 경험을 함께 적었습니다. 회사 현황은 공개된 실적 발표와 채용 공고만 근거로 삼았습니다.</p>
+        <h2><span class="ln"><span class="li" style="--l:0">제도를 고치기 전에</span></span><span class="ln"><span class="li" style="--l:1"><em>해석이 갈리는 기준</em>부터 찾겠습니다.</span></span></h2>
+        <p class="vh-lead">공개 자료와 공고에서 확인한 DB하이텍의 사정 세 가지에 제가 실제로 써 본 방법을 하나씩 맞췄습니다. 회사 현황은 공개된 실적 발표와 채용 공고만 근거로 삼았습니다.</p>
       </div>
     </div>
 
     <div class="vision-grid">
       <div class="rv">
         <span class="v-ic"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="14"/><path d="M20 11v9l6 4"/></svg></span>
-        <span class="mono">01&nbsp;&nbsp;근태와 교대</span>
-        <h5>교대조와 직군별 근태 코드부터 맞추겠습니다</h5>
-        <p>DB하이텍은 2026년 3분기 공장 가동률이 사실상 100%였다고 밝혔습니다. 이런 상황에서는 결원 한 명이 바로 <b>연장근로와 대체근무</b>로 이어집니다. 근태 코드 정의를 맞춘 뒤 교대조별 연장근로와 휴식 간격 분포를 월 단위로 보고하겠습니다.</p>
-        <p class="v-first"><span>관련 실무 경험</span>월 5,500건 근태에서 교대자 연속 11시간 휴식 미확보 등 위반 3종을 자동 검출하는 로직을 설계해 대조 시간을 50% 줄였습니다. <a href="#case-01">Case 01 보기 ↘</a></p>
+        <span class="mono">01&nbsp;&nbsp;가동률 100%</span>
+        <h5>연장근로가 어느 교대조와 직군에 쏠리는지 분포로 보겠습니다</h5>
+        <p>2026년 3분기 공장 가동률이 사실상 100%였다고 공개됐습니다. 이 정도로 가동하면 평균 연장근로 시간보다 <b>특정 교대조와 직군에 쏠린 연장근로와 짧아진 휴식 간격</b>이 먼저 문제가 됩니다. 평균 대신 분포와 상위 구간을 월 단위로 보고 결원 및 대체근무 이력과 나란히 놓겠습니다.</p>
+        <p class="v-first"><span>관련 실무 경험</span>교대자 연속 11시간 휴식 미확보처럼 평균으로는 보이지 않는 위반을 건 단위로 검출하는 로직을 설계했습니다. 도입 후 6개월 운영 기준으로 대조 시간을 50% 줄였습니다. <a href="#case-01">Case 01 보기 ↘</a></p>
       </div>
       <div class="rv">
         <span class="v-ic"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M7 9h18v12H14l-7 5z"/><path d="M25 15h8v13l-5-3h-9v-4"/></svg></span>
-        <span class="mono">02&nbsp;&nbsp;보상</span>
-        <h5>보상 변경안에는 집단별 증감표를 붙이겠습니다</h5>
-        <p>평균 인상률이 같아도 교대수당 비중에 따라 사람마다 받는 금액의 변화가 다릅니다. 변경안마다 총액과 함께 <b>교대조와 직군별 증감</b>을 같은 산식으로 계산해 보고하겠습니다.</p>
-        <p class="v-first"><span>관련 실무 경험</span>장애인 의무고용 목표를 정할 때 법인 전체의 미달 규모와 예상 부담금을 산출해 목표 상향을 승인받았습니다. 공정수당 지급 기준은 시행 전에 운영지침에 정비했습니다. <a href="#case-05">Case 05 보기 ↘</a></p>
+        <span class="mono">02&nbsp;&nbsp;보상과 <span style="white-space:nowrap">e-HR</span></span>
+        <h5>개편 전에 해석이 갈리는 조항과 계산 규칙부터 대조하겠습니다</h5>
+        <p>반복 근태 문의의 3분의 1이 같은 조항을 서로 다르게 읽은 데서 나온 것을 확인한 적이 있습니다. 보상과 근태 규정을 바꿀 때는 기존 문의와 정정 이력에서 <b>해석이 갈리는 조항</b>부터 찾고 규정 문구와 <span style="white-space:nowrap">e-HR</span> 계산 규칙을 한 표로 대조하겠습니다.</p>
+        <p class="v-first"><span>관련 실무 경험</span>반복 근태 문의를 12개 유형으로 나눠 원인 조항을 찾고 문구를 개정했습니다. 장애인 고용 목표는 사업장 대신 법인 전체 부담금으로 계산해 상향을 승인받았습니다. <a href="#case-02">Case 02 보기 ↘</a></p>
       </div>
       <div class="rv">
         <span class="v-ic"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="11" y="11" width="18" height="18"/><path d="M16 11V6M24 11V6M16 34v-5M24 34v-5M11 16H6M11 24H6M34 16h-5M34 24h-5"/><path d="M16 20h8"/></svg></span>
-        <span class="mono">03&nbsp;&nbsp;e-HR</span>
-        <h5>제도 문구와 <span style="white-space:nowrap">e-HR</span> 계산 규칙을 한 표로 대조하겠습니다</h5>
-        <p>규정 문구와 시스템 계산 규칙이 다르면 급여 정정과 문의가 되풀이됩니다. 개편안마다 <b>규정 문구와 근태 코드 및 수당 산식</b>을 대조하고 오픈 전 검증 항목을 정리하겠습니다.</p>
-        <p class="v-first"><span>관련 실무 경험</span>병원정보시스템 교체에 참여해 근태 점검 기준을 검출 로직으로 옮겼습니다. 반복 문의의 원인이 된 규정 문구도 개정했습니다. <a href="#case-02">Case 02 보기 ↘</a></p>
+        <span class="mono">03&nbsp;&nbsp;신규 공정 직무</span>
+        <h5>새 공정 직무의 기준 문서를 한 묶음으로 설계하겠습니다</h5>
+        <p>DB하이텍은 8인치 SiC 전력반도체를 2027년 양산 목표로 준비하고 있다고 밝혔습니다. 공정이 새로 생기면 직무 정의가 확정되기 전에 채용과 평가가 먼저 시작되기 쉽습니다. 직무기술서와 평가 기준 및 보상 조건을 같이 만들고 공정 단계가 바뀔 때 함께 고치겠습니다.</p>
+        <p class="v-first"><span>관련 실무 경험</span>간호법 제정 전 단계에서 PA 직접 채용용 직무기술서와 평가기준표 및 계약서식을 처음 설계했고 법이 바뀔 때마다 3종을 함께 개정했습니다. <a href="#fit">공고 대조 보기 ↘</a></p>
       </div>
     </div>
 
@@ -2081,12 +2086,12 @@ h2 em,h4 em,.cc-ttl em,.vw-h em{font-weight:700!important}
     </div>
 
     <div class="v-plan rv">
-      <span class="mono">맡겨 주시면 이렇게 일하겠습니다</span>
+      <span class="mono">입사 후 순서</span>
       <ol>
-        <li><b class="vp-t">운영 룰과 예외 이력부터 읽습니다</b>보상과 근태 규정 및 e-HR 코드 체계를 먼저 읽고 예외로 처리된 사례부터 정리하겠습니다.</li>
-        <li><b class="vp-t">변경안은 현장과 먼저 맞춥니다</b>적용될 부서와 초안 단계부터 협의하고 자주 나올 질문은 시행 전에 안내문으로 정리하겠습니다.</li>
-        <li><b class="vp-t">시뮬레이션은 집단별로 봅니다</b>총액과 함께 교대조와 직군 및 사업장별 증감을 같은 표에 놓고 보고하겠습니다.</li>
-        <li><b class="vp-t">개선 결과는 전후 수치로 보고합니다</b>제도를 바꾸면 적용 전후를 같은 산식으로 비교해 보고하고 다음 개선의 근거로 쓰겠습니다.</li>
+        <li><b class="vp-t">첫 달 / 규정과 계산 규칙 대조</b>보상과 근태 규정을 <span style="white-space:nowrap">e-HR</span> 근태 코드 및 수당 산식과 대조해 문구와 계산이 다른 곳부터 목록으로 만들겠습니다.</li>
+        <li><b class="vp-t">첫 분기 / 근태 분포 보고</b>교대조와 직군별 연장근로와 휴식 간격 분포를 월 단위 보고 양식으로 만들겠습니다.</li>
+        <li><b class="vp-t">개편 과제 / 집단별 증감 계산</b>보상 변경안마다 총액과 교대조 및 직군별 증감을 같은 산식으로 계산하고 산식과 원천 데이터를 함께 남기겠습니다.</li>
+        <li><b class="vp-t">시스템 반영 / 병행 대조 후 전환</b>개편 제도를 시스템에 반영하면 일정 기간 수기 대조를 병행해 오류 유형을 확인한 뒤 대조를 줄이겠습니다.</li>
       </ol>
     </div>
   </div>
